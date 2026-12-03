@@ -1,0 +1,43 @@
+Adventurer Center
+A large center acting as the hub of all adventurer business in the land. Adventurers of all types such 
+as brawlers, mages, assasins, healers, and scouts can be sitting at the bar or enjoying a small meal in 
+the main hall. There is also a board on the left side of the wall showcasing quests that have yet to be 
+accepted. There is also a receptionist named Gabby at the front desk. Maybe you could learn something from 
+her. 
+#
+Wizard Tower
+An old Hermit is said to live attop the tower's peak. Children in the area tell stories of this hermit 
+and how their face was burned from a magic experiment gone wrong. There are also rumors of the hermit 
+holding on to magical artifacts that could be used to defeat foes. Maybe you could give him something 
+for an artifact in exchange.
+#
+Cafe
+A buzzing and heart warming cafe featuring new brews and blends of urbs from across the world. The buzzing shop 
+seems to be very popular amoung younger people as many of the drinks served are crafted to appeal to younger adventurers 
+and students. It's also a great place to collaborate and meet new people
+#
+The Academy
+The biggest academy in the world for the study of magic, alchemy, and swordplay. Though, right now many 
+are trapped inside because of the spell of an evil warlock whom goes by the name Asgor. To free the children and professors 
+trapped inside the walls of this academy, you must slay Asgor with powerful magic. 
+#
+Attic
+The dark but large attic houses old decorations, hand-me-down clothes bins, and family picture 
+books that feature you when you we younger. A single hanging light centered in the room 
+makes the surroundings barely visible. The temperature becomes extreme up here depending on the season 
+so you always feel uncomfortable here. You can return down to the bedroom. 
+#
+Gold Storage
+The large bank residing in the kingdom housing the valuables of every citizen in the city. Vaults are 
+gaurded by 12 foot tall gargoyles and bank tellers are goblins who never miss a number when handling 
+anothers transaction.
+#
+Forrest
+A dark and un-welcoming forrest showcasing the deafining roars of the powerful monsters that reside there. 
+Adventurers go in and out of the forrest to obtain rare items that can be sold to buyers in the city. 
+Recently, many adventurers have gone missing in the forrest. I wonder if the spell on The Academy had anything 
+to do with it.
+#
+City Center North
+A large center in the north courtyard in the kingdom acting as the convergence of many different 
+shops and sites. 
