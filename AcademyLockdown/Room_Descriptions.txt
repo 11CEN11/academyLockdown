@@ -41,3 +41,8 @@ to do with it.
 City Center North
 A large center in the north courtyard in the kingdom acting as the convergence of many different 
 shops and sites. 
+#
+City Center South
+
+
+
