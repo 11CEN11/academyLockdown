@@ -39,10 +39,10 @@ Recently, many adventurers have gone missing in the forrest. I wonder if the spe
 to do with it.
 #
 City Center North
-A large center in the north courtyard in the kingdom acting as the convergence of many different 
+A large center in the north courtyard in the city acting as the convergence of many different 
 shops and sites. 
 #
 City Center South
-
+A large center in the south courtyard in the city showcasing many different locations and sights.
 
 

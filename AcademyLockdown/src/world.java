@@ -2,18 +2,18 @@
 
 public class world {
 	public static room buildWorld() {
-		room adventurerCenter = new room("Adventurer Center", false);
-		room wizardTower = new room("Wizard Tower", false);
-		room cafe = new room("Cafe", false);
-		room theAcademy = new room("The Academy", false);
-		room goldStorage = new room("Gold Storage", false);
+		room adventurerCenter = new room("adventurercenter", false);
+		room wizardTower = new room("wizardtower", false);
+		room cafe = new room("cafe", false);
+		room theAcademy = new room("theacademy", false);
+		room goldStorage = new room("goldstorage", false);
 		room forest = new room("Forrest", false);
-		room cityCenterNorth = new room("City Center North", "A large center in the north courtyard in the kingdom acting as the convergence of many different shops and sites.");
-		room cityCenterSouth = new room("City Center South", "A large center in the south courtyard in the kingdom acting as the convergence of many different shops and sites.");
-		item woodenWand = new item("Wooden Wand", false);
-		item amulet = new item("Amulet", false);
-		item beer = new item("Beer", false);
-		item goldcoin = new item("Gold Coin", false);
+		room cityCenterNorth = new room("citycenternorth", false);
+		room cityCenterSouth = new room("citycentersouth", false);
+		item woodenWand = new item("woodenwand", false);
+		item amulet = new item("amulet", false);
+		item beer = new item("beer", false);
+		item goldcoin = new goldCoin();
 		item hotbread = new hotbread();
 		item dragonscale = new dragonscale();
 		

@@ -2,9 +2,13 @@
 
 import java.io.Serializable;
 
-public class item {
+public class item implements Serializable {
 	private String itemName;
 	private boolean isHeavy;
+	
+	public item(String n) {
+		this(n, false);
+	}
 	
 	public item(String n, boolean heavy) {
 		itemName = n;
